@@ -42,6 +42,9 @@
     <string name="expenses_quantity_hint">Bloqueado - Elige un producto</string>
     <string name="expenses_note_label">Nota descriptiva / Concepto del Gasto</string>
     <string name="expenses_note_hint">Detalla la razón del gasto (Ej: Pago de factura de energía o Compra de stock a proveedor)</string>
+    <string name="expense_chip_rent">Arrendamiento</string>
+    <string name="expense_chip_utilities">Servicios públicos</string>
+    <string name="expense_chip_taxes">Impuestos</string>
     <string name="expenses_submit">Registrar Gasto de Caja</string>
     <string name="expenses_submitting">Procesando registro financiero…</string>
     <string name="expenses_history_title">Historial de Salidas Registradas</string>
@@ -162,11 +165,15 @@
     <string name="sale_deposit_total">Depósitos: +$%1$s</string>
     <string name="sale_grand_total">Total a cobrar: $%1$s</string>
     <string name="sale_submit">Registrar venta</string>
+    <string name="sale_remove_line">Eliminar línea</string>
+    <string name="sale_qty_hint">Cant.</string>
+    <string name="sale_qty_default">1</string>
     <string name="sale_update">Actualizar venta</string>
     <string name="sale_submitting">Procesando transacción POS…</string>
     <string name="sale_editing">Modo edición activo</string>
     <string name="sale_cancel_edit">Cancelar edición</string>
     <string name="sale_edit">Editar</string>
+    <string name="remove">Eliminar</string>
     <string name="sale_delete">Eliminar</string>
     <string name="sale_history_title">Ventas registradas</string>
     <string name="sale_history_subtitle">Consulta y gestión de transacciones previas.</string>

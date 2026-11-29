@@ -38,6 +38,9 @@ class ExpensesActivity : BaseActivity() {
         binding = ActivityExpensesBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        binding.chipRent.setOnClickListener { binding.etNote.setText("Arrendamiento") }
+        binding.chipUtilities.setOnClickListener { binding.etNote.setText("Servicios públicos") }
+        binding.chipTaxes.setOnClickListener { binding.etNote.setText("Impuestos") }
         setupRecyclerView()
         setupProductDropdown()
         setupListeners()

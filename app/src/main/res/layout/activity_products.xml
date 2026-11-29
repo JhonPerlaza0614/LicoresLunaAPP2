@@ -4,7 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/catalog_background">
+    android:background="@color/catalog_background"
+    android:fitsSystemWindows="true">
 
     <androidx.core.widget.NestedScrollView
         android:id="@+id/scrollView"
@@ -130,7 +131,7 @@
 
                         <!-- Name -->
                         <com.google.android.material.textfield.TextInputLayout
-                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            style="@style/Widget.Material3.TextInputLayout.FilledBox"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:hint="@string/product_name_label"
@@ -145,9 +146,9 @@
                                 android:id="@+id/etProductName"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:hint="@string/product_name_hint"
                                 android:inputType="textCapWords"
-                                android:textColor="@color/text_primary" />
+                                android:textColor="@color/text_primary"
+                                tools:text="Aguardiente Amarillo 750ml" />
                         </com.google.android.material.textfield.TextInputLayout>
 
                         <!-- Price & Stock -->
@@ -159,7 +160,7 @@
                             android:orientation="horizontal">
 
                             <com.google.android.material.textfield.TextInputLayout
-                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                style="@style/Widget.Material3.TextInputLayout.FilledBox"
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_marginEnd="6dp"
@@ -179,11 +180,12 @@
                                     android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
                                     android:inputType="numberDecimal"
-                                    android:textColor="@color/text_primary" />
+                                    android:textColor="@color/text_primary"
+                                    tools:text="42000" />
                             </com.google.android.material.textfield.TextInputLayout>
 
                             <com.google.android.material.textfield.TextInputLayout
-                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                style="@style/Widget.Material3.TextInputLayout.FilledBox"
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="6dp"
@@ -201,7 +203,8 @@
                                     android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
                                     android:inputType="number"
-                                    android:textColor="@color/text_primary" />
+                                    android:textColor="@color/text_primary"
+                                    tools:text="24" />
                             </com.google.android.material.textfield.TextInputLayout>
                         </LinearLayout>
 
@@ -224,7 +227,7 @@
 
                             <com.google.android.material.textfield.TextInputLayout
                                 android:id="@+id/tilVatRate"
-                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                style="@style/Widget.Material3.TextInputLayout.FilledBox"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
@@ -261,7 +264,7 @@
 
                             <com.google.android.material.textfield.TextInputLayout
                                 android:id="@+id/tilDepositAmount"
-                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                style="@style/Widget.Material3.TextInputLayout.FilledBox"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
@@ -412,7 +415,7 @@
 
                 <!-- Search Input -->
                 <com.google.android.material.textfield.TextInputLayout
-                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    style="@style/Widget.Material3.TextInputLayout.FilledBox"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
@@ -429,7 +432,10 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:inputType="text"
-                        android:textColor="@color/text_primary" />
+                        android:minHeight="52dp"
+                        android:textColor="@color/text_primary"
+                        android:textSize="16sp"
+                        tools:text="Aguardiente" />
                 </com.google.android.material.textfield.TextInputLayout>
 
                 <!-- Category Filters Horizontal Chips -->
@@ -478,7 +484,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:nestedScrollingEnabled="false" />
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:paddingBottom="96dp" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

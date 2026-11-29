@@ -20,17 +20,19 @@
         android:padding="12dp">
 
         <!-- Image Container with Badge -->
+        <!-- Image Container with Badge -->
         <FrameLayout
             android:layout_width="96dp"
             android:layout_height="96dp"
-            android:background="#080B12">
+            android:background="@color/input_background">
 
             <ImageView
                 android:id="@+id/ivProductImage"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:contentDescription="@string/product_image"
-                android:scaleType="centerCrop" />
+                android:scaleType="centerCrop"
+                tools:src="@drawable/logo" />
 
             <TextView
                 android:id="@+id/tvNoImage"
@@ -38,7 +40,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:text="@string/product_no_image"
-                android:textColor="@color/text_secondary"
+                android:textColor="@color/text_primary"
                 android:textSize="11sp"
                 android:textStyle="bold"
                 android:visibility="visible" />
@@ -49,6 +51,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="top|start"
                 android:layout_margin="4dp"
+                android:background="@color/card_background"
                 android:paddingHorizontal="6dp"
                 android:paddingVertical="2dp"
                 android:textColor="@color/stock_available"
@@ -138,7 +141,9 @@
                 android:id="@+id/btnEdit"
                 style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="88dp"
-                android:layout_height="38dp"
+                android:layout_height="48dp"
+                android:minWidth="48dp"
+                android:minHeight="48dp"
                 android:paddingHorizontal="4dp"
                 android:text="@string/product_edit_button"
                 android:textColor="@color/text_primary"
@@ -149,7 +154,9 @@
                 android:id="@+id/btnArchive"
                 style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="88dp"
-                android:layout_height="38dp"
+                android:layout_height="48dp"
+                android:minWidth="48dp"
+                android:minHeight="48dp"
                 android:layout_marginTop="4dp"
                 android:paddingHorizontal="4dp"
                 android:text="@string/product_archive_button"
