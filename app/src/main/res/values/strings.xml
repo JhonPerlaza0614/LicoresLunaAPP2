@@ -1,3 +1,201 @@
 <resources>
     <string name="app_name">Licores Luna2</string>
+    <string name="catalog_title">Catálogo Disponible</string>
+    <string name="catalog_subtitle">Consulta precios y stock en tiempo real.</string>
+    <string name="search_hint">Buscar producto...</string>
+    <string name="all_categories">Todas las categorías</string>
+    <string name="available">Disponible</string>
+    <string name="sold_out">Agotado</string>
+    <string name="user">Usuario</string>
+    <string name="admin_role">👑 Administrador</string>
+    <string name="user_role">👤 Usuario</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="quick_sale_title">⚡ Venta Libre</string>
+    <string name="quick_sale_subtitle">Ingreso rápido para confitería, cigarrillos y artículos menores.</string>
+    <string name="quick_sale_amount_label">MONTO DEL INGRESO</string>
+    <string name="quick_sale_amount_hint">0.00</string>
+    <string name="quick_sale_submit">🚀 Registrar ingreso</string>
+    <string name="quick_sale_invalid_amount">Por favor, ingresa un monto válido mayor a 0.</string>
+    <string name="quick_sale_success">¡Ingreso activo de %1$s registrado con éxito!</string>
+    <string name="quick_sale_error">Error al registrar el ingreso libre.</string>
+    <string name="back">Volver</string>
+    <string name="retry">Reintentar</string>
+    <string name="no_products">0 productos encontrados</string>
+    <string name="no_products_filters">No se encontraron productos para los filtros seleccionados.</string>
+    <string name="catalog_connection_error">Error al conectar con la base de datos.</string>
+    <string name="product_image">Imagen del producto</string>
+    <string name="product_stock">Stock: %1$d uds.</string>
+    <string name="product_deposit">🛡️ Envase: +%1$s</string>
+    <plurals name="products_found">
+        <item quantity="one">%1$d producto encontrado</item>
+        <item quantity="other">%1$d productos encontrados</item>
+    </plurals>
+
+    <!-- Módulo de egresos -->
+    <string name="expenses_title">💸 Egresos y Compras</string>
+    <string name="expenses_subtitle">Registra salidas de dinero generales o compras de mercancía.</string>
+    <string name="expenses_amount_label">Monto Salida ($)</string>
+    <string name="expenses_amount_hint">Ej: 45000</string>
+    <string name="expenses_product_label">Vincular a Producto (Opcional)</string>
+    <string name="expenses_general_option">-- Gasto General Operativo --</string>
+    <string name="expenses_quantity_label">Cantidad Comprada</string>
+    <string name="expenses_quantity_hint">Bloqueado - Elige un producto</string>
+    <string name="expenses_note_label">Nota descriptiva / Concepto del Gasto</string>
+    <string name="expenses_note_hint">Detalla la razón del gasto (Ej: Pago de factura de energía o Compra de stock a proveedor)</string>
+    <string name="expense_chip_rent">Arrendamiento</string>
+    <string name="expense_chip_utilities">Servicios públicos</string>
+    <string name="expense_chip_taxes">Impuestos</string>
+    <string name="expenses_submit">Registrar Gasto de Caja</string>
+    <string name="expenses_submitting">Procesando registro financiero…</string>
+    <string name="expenses_history_title">Historial de Salidas Registradas</string>
+    <string name="expenses_history_subtitle">Auditoría en tiempo real de los flujos de dinero.</string>
+    <string name="expenses_total_label">Total Egreso Catálogo:</string>
+    <string name="expenses_search_hint">Buscar por descripción…</string>
+    <string name="expenses_loading">Sincronizando caja de egresos…</string>
+    <string name="expenses_empty">No se registran egresos que coincidan con la búsqueda.</string>
+    <string name="expenses_invalid_amount">El monto del gasto debe ser un valor mayor a cero.</string>
+    <string name="expenses_note_required">Por favor, describe el concepto del gasto.</string>
+    <string name="expenses_invalid_quantity">Si asocias un producto, debes especificar una cantidad válida comprada.</string>
+    <string name="expenses_success_stock">Gasto registrado e inventario incrementado correctamente.</string>
+    <string name="expenses_success_general">Gasto operativo registrado con éxito.</string>
+    <string name="expenses_load_error">Error al sincronizar el módulo de egresos.</string>
+    <string name="expenses_submit_error">Error crítico al procesar la transacción.</string>
+    <string name="expenses_type_stock">📦 Stock: +%1$d %2$s</string>
+    <string name="expenses_type_general">⚙️ General</string>
+    <string name="expenses_money_format">$%1$s</string>
+    <string name="expenses_negative_amount">-%1$s</string>
+    <!-- Login -->
+    <string name="login_title">Licores Luna</string>
+    <string name="login_subtitle">Ingresa con tus credenciales de Supabase</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_warning_format">⚠️ %1$s</string>
+
+    <!-- Home -->
+    <string name="admin_panel_title">Panel Administrador</string>
+    <string name="admin_panel_subtitle">Gestión de inventario, productos y operaciones en tiempo real.</string>
+    <string name="admin_menu_title">Menú Admin</string>
+    <string name="sale_title">🛒 Venta</string>
+    <string name="sale_subtitle">Registrar y gestionar ventas</string>
+    <string name="products_title">📦 Productos</string>
+    <string name="products_subtitle">Catálogo e inventario</string>
+    <string name="quick_sale_card_title">⚡ Venta Libre</string>
+    <string name="quick_sale_card_subtitle">Venta rápida por monto libre</string>
+    <string name="summary_title">📈 Resumen</string>
+    <string name="summary_subtitle">Reportes y estadísticas</string>
+
+    <!-- General -->
+    <string name="section_under_development">Sección en desarrollo</string>
+    <string name="back_arrow">← Volver</string>
+
+    <!-- Productos -->
+    <string name="products_header_new">📦 Registro de Nuevo Producto</string>
+    <string name="products_header_edit">📝 Editando Ficha de Producto</string>
+    <string name="products_header_desc">Configura especificaciones comerciales, impuestos, depósitos de envases retornables y stock disponible.</string>
+    <string name="product_name_label">NOMBRE DEL PRODUCTO</string>
+    <string name="product_name_hint">Ej: Cerveza Club Colombia 330ml</string>
+    <string name="product_price_label">PRECIO DE VENTA PÚBLICO ($)</string>
+    <string name="product_stock_label">INVENTARIO FÍSICO ACTUAL</string>
+    <string name="product_vat_enable">Gravar Impuesto (IVA)</string>
+    <string name="product_vat_rate_label">Tasa de Impuesto IVA (Ej: 0.19 para 19%)</string>
+    <string name="product_deposit_enable">Depósito Por Envase Retornable</string>
+    <string name="product_deposit_amount_label">Valor del Depósito / Envase ($)</string>
+    <string name="product_tags_label">CATEGORÍAS / ETIQUETAS ASOCIADAS</string>
+    <string name="product_image_label">IMAGEN ILUSTRATIVA DEL PRODUCTO</string>
+    <string name="product_select_image">Seleccionar Imagen</string>
+    <string name="product_submit_create">Crear Producto</string>
+    <string name="product_submit_update">Guardar Cambios</string>
+    <string name="product_submit_processing">Procesando cambios...</string>
+    <string name="product_cancel_edit">Cancelar</string>
+    <string name="products_list_title">Inventario de Productos Activos</string>
+    <string name="products_list_subtitle">Listado integrado de monitoreo técnico y control logístico.</string>
+    <string name="products_search_hint">Buscar por nombre...</string>
+    <string name="products_loading">Sincronizando catálogo...</string>
+    <string name="product_no_image">Sin Imagen</string>
+    <string name="product_units_format">%1$d Unidades</string>
+    <string name="product_out_of_stock">Agotado</string>
+    <string name="product_edit_button">Editar</string>
+    <string name="product_archive_button">Archivar</string>
+    <string name="product_confirm_create">¿Estás seguro de crear el producto "%1$s"?</string>
+    <string name="product_confirm_update">¿Deseas guardar los cambios en el producto "%1$s"?</string>
+    <string name="product_confirm_archive">¿Estás seguro de archivar "%1$s"? El producto no aparecerá en el catálogo.</string>
+    <string name="product_created_success">Producto registrado correctamente en el catálogo.</string>
+    <string name="product_updated_success">Producto actualizado con éxito.</string>
+    <string name="product_archived_success">Producto removido del catálogo activo.</string>
+    <string name="product_error_generic">Ocurrió un error inesperado al procesar la solicitud.</string>
+    <string name="no_file_selected">No se ha seleccionado archivo</string>
+
+    <!-- Filter & Form Toggle -->
+    <string name="product_new_button">➕ Nuevo Producto</string>
+    <string name="product_hide_form">➖ Ocultar Formulario</string>
+    <string name="filter_all_categories">Todas las categorías</string>
+    <string name="filter_status_all">Todos</string>
+    <string name="filter_status_active">Activos</string>
+    <string name="filter_status_available">En Stock</string>
+    <string name="filter_status_out_of_stock">Agotados</string>
+    <string name="filter_status_archived">Archivados</string>
+    <string name="product_unarchive_button">Restaurar</string>
+    <string name="product_unarchived_success">Producto restaurado al catálogo activo.</string>
+
+    <!-- Settings & Theme -->
+    <string name="settings_title">Configuración y Preferencias</string>
+    <string name="settings_subtitle">Personaliza la apariencia de la aplicación y tus preferencias de usuario.</string>
+    <string name="settings_theme_section_title">APARIENCIA Y TEMA VISUAL</string>
+    <string name="settings_theme_section_subtitle">Selecciona el modo de color para la interfaz de la aplicación.</string>
+    <string name="settings_theme_light">Modo Claro ☀️</string>
+    <string name="settings_theme_dark">Modo Oscuro 🌙</string>
+    <string name="settings_theme_system">Igual que el dispositivo 📱</string>
+    <string name="settings_font_section_title">TAMAÑO DE TEXTO</string>
+    <string name="settings_font_section_subtitle">Elige un tamaño cómodo. El texto grande está limitado para evitar desbordes.</string>
+    <string name="settings_font_small">Pequeño</string>
+    <string name="settings_font_default">Predeterminado</string>
+    <string name="settings_font_large">Grande</string>
+    <string name="settings_card_title">Configuración</string>
+    <string name="settings_card_subtitle">Tema de la app y preferencias</string>
+
+    <!-- Ventas -->
+    <string name="sale_search_hint">Buscar producto</string>
+    <string name="sale_current_lines">Productos en la venta actual</string>
+    <string name="sale_empty_lines">Usa el buscador para añadir productos a la venta.</string>
+    <string name="sale_payment_method">Método de pago</string>
+    <string name="sale_cash">💵 Efectivo</string>
+    <string name="sale_transfer">📱 Transferencia</string>
+    <string name="sale_subtotal">Subtotal líquido: $%1$s</string>
+    <string name="sale_deposit_total">Depósitos: +$%1$s</string>
+    <string name="sale_grand_total">Total a cobrar: $%1$s</string>
+    <string name="sale_submit">Registrar venta</string>
+    <string name="sale_remove_line">Eliminar línea</string>
+    <string name="sale_qty_hint">Cant.</string>
+    <string name="sale_qty_default">1</string>
+    <string name="sale_update">Actualizar venta</string>
+    <string name="sale_submitting">Procesando transacción POS…</string>
+    <string name="sale_editing">Modo edición activo</string>
+    <string name="sale_cancel_edit">Cancelar edición</string>
+    <string name="sale_edit">Editar</string>
+    <string name="remove">Eliminar</string>
+    <string name="sale_delete">Eliminar</string>
+    <string name="sale_history_title">Ventas registradas</string>
+    <string name="sale_history_subtitle">Consulta y gestión de transacciones previas.</string>
+    <string name="sale_empty_history">No hay ventas registradas para el día seleccionado.</string>
+    <string name="sale_add_product">Agrega al menos un producto a la lista de venta.</string>
+    <string name="sale_created">Venta asentada, stock actualizado y registrada correctamente.</string>
+    <string name="sale_updated">Venta actualizada e inventario recalculado con éxito.</string>
+    <string name="sale_deleted">Venta eliminada y stock restaurado en el inventario.</string>
+    <string name="sale_submit_error">Error al procesar la venta.</string>
+    <string name="sale_load_error">Error al cargar los productos disponibles.</string>
+    <string name="sale_history_error">Error al cargar el historial de ventas.</string>
+    <string name="sale_delete_error">Error al eliminar la venta.</string>
+    <string name="sale_delete_title">Eliminar venta</string>
+    <string name="sale_delete_message">¿Eliminar esta venta? El stock correspondiente se devolverá automáticamente.</string>
+    <string name="sale_replace_title">Editar venta</string>
+    <string name="sale_replace_message">Hay productos en la terminal. ¿Deseas reemplazarlos con los datos de esta venta?</string>
+    <string name="sale_replace">Reemplazar</string>
+    <string name="sale_line_base">Base: $%1$s | Depósito: +$%2$s</string>
+    <string name="sale_charge_deposit">Cobrar envase</string>
+    <string name="sale_exchange_deposit">Trae envase (intercambio)</string>
+    <plurals name="sale_items_count">
+        <item quantity="one">%1$d item registrado</item>
+        <item quantity="other">%1$d items registrados</item>
+    </plurals>
 </resources>

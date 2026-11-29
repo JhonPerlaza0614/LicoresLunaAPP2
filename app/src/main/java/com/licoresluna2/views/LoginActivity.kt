@@ -4,30 +4,40 @@ import android.content.Intent
 import android.os.Bundle
 import android.util.Patterns
 import android.view.View
-import androidx.appcompat.app.AppCompatActivity
+import androidx.activity.enableEdgeToEdge
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import com.licoresluna2.LicoresLunaApp
+import com.licoresluna2.R
 import com.licoresluna2.databinding.ActivityLoginBinding
 import io.github.jan.supabase.gotrue.auth
 import io.github.jan.supabase.gotrue.providers.builtin.Email
 import kotlinx.coroutines.launch
 
-class LoginActivity : AppCompatActivity() {
+class LoginActivity : BaseActivity() {
 
     private lateinit var binding: ActivityLoginBinding
     private val app by lazy { application as LicoresLunaApp }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
 
         // Si ya hay una sesión activa, ir directo a HomeActivity
-        if (app.sessionManager.isLoggedIn() || app.supabaseClient.auth.currentUserOrNull() != null) {
+        if (app.sessionManager.isLoggedIn() || (app.supabaseClient.auth.currentUserOrNull() != null)) {
             navigateToHome()
             return
         }
 
         binding = ActivityLoginBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
 
         setupListeners()
     }
@@ -76,7 +86,7 @@ class LoginActivity : AppCompatActivity() {
     }
 
     private fun performLogin(emailInput: String, passwordInput: String) {
-        setLoading(true)
+        setLoading(isLoading = true)
         hideMessage()
 
         lifecycleScope.launch {
@@ -90,7 +100,7 @@ class LoginActivity : AppCompatActivity() {
                 val user = app.supabaseClient.auth.currentUserOrNull()
                 if (user == null) {
                     showMessage("No se pudo obtener la sesión del usuario. Intenta de nuevo.")
-                    setLoading(false)
+                    setLoading(isLoading = false)
                     return@launch
                 }
 
@@ -101,7 +111,7 @@ class LoginActivity : AppCompatActivity() {
                 app.sessionManager.saveUserSession(
                     userId = user.id,
                     email = user.email ?: emailInput,
-                    isAdmin = isAdmin
+                    isAdmin = isAdmin,
                 )
 
                 navigateToHome()
@@ -127,7 +137,7 @@ class LoginActivity : AppCompatActivity() {
                 }
 
                 showMessage(friendlyMessage)
-                setLoading(false)
+                setLoading(isLoading = false)
             }
         }
     }
@@ -148,7 +158,7 @@ class LoginActivity : AppCompatActivity() {
     }
 
     private fun showMessage(msg: String) {
-        binding.tvMessage.text = "⚠️ $msg"
+        binding.tvMessage.text = getString(R.string.login_warning_format, msg)
         binding.tvMessage.visibility = View.VISIBLE
     }
 
